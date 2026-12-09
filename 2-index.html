@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>زياد السيد — موشن جرافيك ومونتاج فيديو</title>
+<meta name="description" content="موشن جرافيك ومونتاج فيديو من 2021. ريلز وفيديوهات قصيرة بالعربي والإنجليزي، كابشن عربي متزامن مع الصوت، تعليق صوتي مصري، تسليم 1080p.">
+<meta property="og:title" content="زياد السيد — موشن جرافيك ومونتاج فيديو">
+<meta property="og:description" content="ريلز وفيديوهات قصيرة بالعربي والإنجليزي. موشن جرافيك، كابشن متزامن مع الصوت، تعليق صوتي مصري، تسليم 1080p.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --bg:#0c0b0a; --bg2:#131110; --line:#2a2622; --txt:#f4efe8; --dim:#a89e93;
+    --acc:#ff8a3d; --acc2:#ffd166;
+    --ar:"Segoe UI","Noto Kufi Arabic","Dubai",Tahoma,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:var(--ar);line-height:1.75;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+  a{color:inherit}
+  header{position:sticky;top:0;z-index:10;background:rgba(12,11,10,.86);backdrop-filter:blur(10px);
+         border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand{font-weight:800;letter-spacing:.2px;font-size:17px}
+  .brand span{color:var(--acc)}
+  .navlinks{display:flex;gap:18px;font-size:14px;color:var(--dim);flex-wrap:wrap}
+  .navlinks a{text-decoration:none}
+  .navlinks a:hover{color:var(--txt)}
+  .hero{padding:64px 0 46px;border-bottom:1px solid var(--line)}
+  .kicker{color:var(--acc);font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px}
+  h1{font-size:clamp(30px,6.4vw,54px);line-height:1.25;margin:0 0 16px;letter-spacing:-.01em}
+  .lede{font-size:clamp(16px,2.4vw,20px);color:#d8cfc4;max-width:46ch;margin:0 0 26px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:13px 22px;border-radius:999px;
+       border:1px solid var(--line);transition:transform .15s,border-color .15s}
+  .btn:hover{transform:translateY(-2px);border-color:var(--acc)}
+  .btn.primary{background:var(--acc);color:#1a0f06;border-color:var(--acc)}
+  .facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;color:var(--dim);font-size:14px}
+  .facts b{color:var(--txt);font-weight:700}
+  section{padding:54px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:clamp(22px,3.6vw,30px);margin:0 0 8px}
+  .sub{color:var(--dim);margin:0 0 30px;font-size:15px;max-width:60ch}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .card{background:linear-gradient(180deg,#151312,#100e0d);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:18px}
+  .card p{margin:0;color:var(--dim);font-size:14.5px}
+  .num{font-size:12px;color:var(--acc);letter-spacing:.16em;display:block;margin-bottom:10px}
+  .price{display:flex;align-items:baseline;gap:8px;margin:6px 0 10px}
+  .price strong{font-size:26px}
+  .price small{color:var(--dim);font-size:13px}
+  ul.ticks{list-style:none;padding:0;margin:14px 0 0;color:var(--dim);font-size:14px}
+  ul.ticks li{position:relative;padding-right:20px;margin-bottom:8px}
+  ul.ticks li:before{content:"";position:absolute;right:0;top:10px;width:8px;height:8px;border-radius:50%;
+       background:var(--acc);opacity:.85}
+  .links{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  a.linkcard{display:flex;flex-direction:column;gap:4px;text-decoration:none;background:#141211;
+       border:1px solid var(--line);border-radius:14px;padding:18px 20px;transition:border-color .15s,transform .15s}
+  a.linkcard:hover{border-color:var(--acc);transform:translateY(-2px)}
+  a.linkcard b{font-size:15.5px}
+  a.linkcard span{color:var(--dim);font-size:13.5px}
+  .steps{counter-reset:s;display:grid;gap:18px}
+  .step{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start}
+  .step .dot{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;
+       justify-content:center;font-size:14px;color:var(--acc)}
+  .step h4{margin:2px 0 4px;font-size:16px}
+  .step p{margin:0;color:var(--dim);font-size:14.5px}
+  .contact{text-align:center;padding:66px 0}
+  .contact h2{font-size:clamp(24px,4.4vw,34px)}
+  .contact p{color:var(--dim);max-width:52ch;margin:12px auto 26px}
+  .mail{font-size:clamp(17px,3vw,22px);font-weight:700;text-decoration:none;border-bottom:2px solid var(--acc);
+        padding-bottom:3px;word-break:break-all}
+  .note{margin-top:26px;color:#6f665d;font-size:13px}
+  /* English block */
+  .en{direction:ltr;text-align:left;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .en .lede{max-width:52ch}
+  .en ul.ticks li{padding-right:0;padding-left:20px}
+  .en ul.ticks li:before{right:auto;left:0}
+  .en .step{grid-template-columns:40px 1fr}
+  footer{padding:30px 0 46px;color:#6f665d;font-size:13px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  @media (max-width:640px){
+    .hero{padding:42px 0 34px}
+    section{padding:40px 0}
+    .navlinks{display:none}
+    .facts{gap:14px;font-size:13px}
+    .step{grid-template-columns:34px 1fr;gap:10px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">زياد السيد <span>·</span> Ziad Elsayed</div>
+    <nav class="navlinks">
+      <a href="#services">الخدمات</a>
+      <a href="#work">الشغل</a>
+      <a href="#pricing">الأسعار</a>
+      <a href="#process">طريقة العمل</a>
+      <a href="#contact">تواصل</a>
+      <a href="#english">English</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <p class="kicker">موشن جرافيك · مونتاج · ريلز</p>
+    <h1>باخد الفيديو من الفكرة للسكريبت للمونتاج<br>لحد الملف النهائي جاهز للنشر.</h1>
+    <p class="lede">موشن جرافيك ومونتير من 2021. شغلي الأساسي ريلز وفيديوهات قصيرة بالعربي والإنجليزي:
+      مونتاج، كابشن عربي متزامن مع الصوت، موشن جرافيك، وتعليق صوتي مصري — تسليم 1080p.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:zozelmaystro@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%B4%D8%BA%D9%84%20%E2%80%94%20%D9%85%D9%88%D9%86%D8%AA%D8%A7%D8%AC%20%D9%88%D9%85%D9%88%D8%B4%D9%86%20%D8%AC%D8%B1%D8%A7%D9%81%D9%8A%D9%83">كلّمني بالإيميل</a>
+      <a class="btn" href="#work">شوف الشغل</a>
+    </div>
+    <div class="facts">
+      <div><b>من 2021</b> شغل مونتاج وموشن</div>
+      <div><b>عربي + إنجليزي</b> فيديو وكابشن</div>
+      <div><b>1080p</b> تسليم نهائي جاهز للنشر</div>
+      <div><b>3 أيام</b> مدة التنفيذ المعتادة</div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>اللي بعمله</h2>
+      <p class="sub">كل خدمة لوحدها، أو مجمّعة في ريل واحد كامل.</p>
+      <div class="grid">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>ريلز وفيديو قصير</h3>
+          <p>مونتاج عمودي للريلز وال shorts: قطع على الإيقاع، تصحيح ألوان، تحسين الصوت، وتصدير جاهز للمنصات.</p>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>موشن جرافيك</h3>
+          <p>عناوين متحركة، أنيميشن للأرقام والرسومات، وانتقالات مبنية على الهوية — مش قوالب جاهزة.</p>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>كابشن عربي متزامن مع الصوت</h3>
+          <p>تفريغ دقيق للكلام وترجمة الكابشن على التوقيت، بشكل يقرأ بسهولة على الموبايل.</p>
+        </div>
+        <div class="card">
+          <span class="num">04</span>
+          <h3>تعليق صوتي مصري</h3>
+          <p>فويس أوفر باللهجة المصرية بنبرة طبيعية، أو نسخة إنجليزية — منفصل أو مدموج على الفيديو.</p>
+        </div>
+        <div class="card">
+          <span class="num">05</span>
+          <h3>فيديو بالعربي والإنجليزي</h3>
+          <p>نسختين من نفس الفيديو: عربي للسوق المحلي وإنجليزي للعميل الأجنبي، بنفس الهوية.</p>
+        </div>
+        <div class="card">
+          <span class="num">06</span>
+          <h3>كتابة سكريبت وإعلانات</h3>
+          <p>سكريبت مكتوب على البريف نفسه، مش قالب مكرر — مع نسخة قصيرة للإعلان.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>الشغل</h2>
+      <p class="sub">نماذج وخدماتي على المنصات — افتح أي رابط وتشوف بنفسك.</p>
+      <div class="links">
+        <a class="linkcard" href="https://www.youtube.com/@zozelmaystro" target="_blank" rel="noopener">
+          <b>يوتيوب — zoz elmaystro</b>
+          <span>ريلز وأعمال موشن جرافيك منشورة</span>
+        </a>
+        <a class="linkcard" href="https://kafiil.com/service/255344" target="_blank" rel="noopener">
+          <b>خدمة الريلز على كافيل</b>
+          <span>الخدمة المتاحة للحجز الآن</span>
+        </a>
+        <a class="linkcard" href="https://kafiil.com/portfolio/125391" target="_blank" rel="noopener">
+          <b>بورتفوليو كافيل</b>
+          <span>نماذج مختارة من الشغل</span>
+        </a>
+        <a class="linkcard" href="https://www.fiverr.com/zyadelsayd" target="_blank" rel="noopener">
+          <b>فايفر</b>
+          <span>جيجات المونتاج والموشن</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <h2>الأسعار</h2>
+      <p class="sub">الأسعار بالجنيه المصري، والسعر النهائي بيتأكد قبل بدء الشغل على حسب مدة الفيديو وعدد النسخ.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>ريل قصير</h3>
+          <div class="price"><strong>—</strong><small>جنيه / ريل</small></div>
+          <ul class="ticks">
+            <li>مونتاج + كابشن عربي</li>
+            <li>تصدير 1080p</li>
+            <li>تعديل واحد</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>ريل + موشن جرافيك</h3>
+          <div class="price"><strong>—</strong><small>جنيه / ريل</small></div>
+          <ul class="ticks">
+            <li>كل اللي في الباقة الأولى</li>
+            <li>عناوين وأنيميشن على الهوية</li>
+            <li>تعديلين</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>باقة شهرية</h3>
+          <div class="price"><strong>—</strong><small>جنيه / شهر</small></div>
+          <ul class="ticks">
+            <li>عدد ريلز متفق عليه شهرياً</li>
+            <li>أولوية في التنفيذ</li>
+            <li>نسخة عربي وإنجليزي</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <h2>طريقة العمل</h2>
+      <p class="sub">واضحة من أول رسالة، عشان مفيش مفاجآت في الآخر.</p>
+      <div class="steps">
+        <div class="step"><div class="dot">١</div><div>
+          <h4>البريف</h4><p>الهدف، الجمهور، ومدة الفيديو. لو فيه فوتیج أو لوجو بيتبعت من الأول.</p></div></div>
+        <div class="step"><div class="dot">٢</div><div>
+          <h4>السكريبت والستوري</h4><p>سكريبت مكتوب على البريف، وترتيب المشاهد قبل ما المونتاج يبدأ.</p></div></div>
+        <div class="step"><div class="dot">٣</div><div>
+          <h4>المونتاج والموشن</h4><p>قطع، ألوان، صوت، كابشن على التوقيت، وعناوين متحركة.</p></div></div>
+        <div class="step"><div class="dot">٤</div><div>
+          <h4>التسليم</h4><p>ملف 1080p جاهز للنشر، والتعديلات المتفق عليها قبل التسليم النهائي.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>عندك فيديو محتاج يتعمل؟</h2>
+      <p>ابعت البريف على الإيميل، وردّي عليك بمدة التنفيذ والسعر قبل أي شغل.</p>
+      <a class="mail" href="mailto:zozelmaystro@gmail.com">zozelmaystro@gmail.com</a>
+      <p class="note">التواصل بالإيميل فقط في الوقت الحالي.</p>
+    </div>
+  </section>
+
+  <section id="english" class="en" dir="ltr" lang="en">
+    <div class="wrap">
+      <p class="kicker">Motion graphics · Editing · Short-form</p>
+      <h2>Ziad Elsayed — motion graphics &amp; video editor</h2>
+      <p class="sub">Working since 2021. I take a video from brief to a finished, publish-ready file.</p>
+      <div class="grid" style="margin-top:26px">
+        <div class="card">
+          <h3>Reels &amp; short-form editing</h3>
+          <p>Vertical edits for Reels and Shorts: beat-timed cuts, colour, audio cleanup, and a clean 1080p export.</p>
+        </div>
+        <div class="card">
+          <h3>Motion graphics</h3>
+          <p>Animated titles, number and shape animation, and transitions built around your brand, not stock templates.</p>
+        </div>
+        <div class="card">
+          <h3>Arabic captions, timed to the audio</h3>
+          <p>Accurate transcription and captions placed on the beat, styled to be readable on a phone.</p>
+        </div>
+        <div class="card">
+          <h3>Egyptian Arabic voice-over</h3>
+          <p>Natural Egyptian Arabic delivery, or an English version, delivered separately or mixed into the edit.</p>
+        </div>
+        <div class="card">
+          <h3>Arabic and English versions</h3>
+          <p>One edit, two language versions for local and international audiences, same look and feel.</p>
+        </div>
+        <div class="card">
+          <h3>Script and ad copy</h3>
+          <p>A script written for your brief, plus a short cut for paid ads.</p>
+        </div>
+      </div>
+      <h2 style="margin-top:44px">Work</h2>
+      <div class="links" style="margin-top:16px">
+        <a class="linkcard" href="https://www.youtube.com/@zozelmaystro" target="_blank" rel="noopener">
+          <b>YouTube — zoz elmaystro</b><span>Published reels and motion work</span></a>
+        <a class="linkcard" href="https://kafiil.com/service/255344" target="_blank" rel="noopener">
+          <b>Kafiil service</b><span>The reel service, bookable now</span></a>
+        <a class="linkcard" href="https://kafiil.com/portfolio/125391" target="_blank" rel="noopener">
+          <b>Kafiil portfolio</b><span>Selected work</span></a>
+        <a class="linkcard" href="https://www.fiverr.com/zyadelsayd" target="_blank" rel="noopener">
+          <b>Fiverr</b><span>Editing and motion gigs</span></a>
+      </div>
+      <p class="sub" style="margin-top:30px">Usual turnaround is three days. Tell me the length and the number of versions and I will confirm the price before any work starts.</p>
+      <p><a class="btn primary" href="mailto:zozelmaystro@gmail.com?subject=Video%20project%20%E2%80%94%20motion%20%26%20editing">Email me</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div>© <span id="y">2026</span> زياد السيد — Ziad Elsayed</div>
+  <div><a href="mailto:zozelmaystro@gmail.com">zozelmaystro@gmail.com</a></div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
